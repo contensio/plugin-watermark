@@ -1,0 +1,33 @@
+{
+    "name": "contensio/plugin-watermark",
+    "description": "Media watermark for Contensio - auto-apply text or image watermark to uploaded images with configurable position, opacity and scale.",
+    "type": "library",
+    "license": "AGPL-3.0-or-later",
+    "keywords": ["contensio", "plugin", "watermark", "media", "image"],
+    "homepage": "https://contensio.com",
+    "authors": [
+        {
+            "name": "Iosif Gabriel Chimilevschi",
+            "homepage": "https://contensio.com",
+            "role": "Creator"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-gd": "*",
+        "contensio/contensio": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Watermark\\": "src/"
+        }
+    },
+    "extra": {
+        "cms": {
+            "type": "plugin",
+            "provider": "Contensio\\Watermark\\WatermarkServiceProvider"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

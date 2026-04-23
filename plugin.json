@@ -1,0 +1,25 @@
+{
+    "name": "contensio/plugin-watermark",
+    "label": "Media Watermark",
+    "description": "Automatically apply a text or image watermark to uploaded images. Configurable position, opacity, scale, and margin. Includes an artisan command to bulk-apply to existing files.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Watermark\\WatermarkServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Watermark\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": {
+        "placement": "tools",
+        "label": "Watermark",
+        "icon": "bi-droplet-half",
+        "route": "contensio-watermark.settings",
+        "permission": "plugins.configure"
+    },
+    "removable": true
+}
